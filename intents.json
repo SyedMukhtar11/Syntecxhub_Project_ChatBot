@@ -1,0 +1,92 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "Hello",
+        "Good morning",
+        "Good evening",
+        "What's up"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there! What can I do for you?",
+        "Hey! How may I assist you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "I am leaving",
+        "Have a good day"
+      ],
+      "responses": [
+        "Goodbye! Take care 😊",
+        "See you later!",
+        "Have a great day!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot",
+        "Appreciate it"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime 😊"
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "Tell me about yourself",
+        "What is this bot"
+      ],
+      "responses": [
+        "I am a simple AI chatbot built using Python and TensorFlow.",
+        "I'm a chatbot trained to answer basic questions.",
+        "I help users by responding to simple text queries."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help",
+        "I need help",
+        "Can you help me?",
+        "What can you do?",
+        "How can you help me?"
+      ],
+      "responses": [
+        "Sure! Tell me what you need help with.",
+        "I'm here to help. Ask me anything!",
+        "How can I assist you?"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name?",
+        "Who should I call you?",
+        "Do you have a name?"
+      ],
+      "responses": [
+        "You can call me ChatBot 😊",
+        "I'm your friendly chatbot!",
+        "I don't have a fancy name, but I'm here to help."
+      ]
+    }
+  ]
+}
